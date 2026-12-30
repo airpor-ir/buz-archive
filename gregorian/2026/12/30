@@ -1,0 +1,274 @@
+{
+  "arrivals": {
+    "PRS4464": {
+      "flight_number": "PRS4464",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T08:30:00",
+      "estimated": null,
+      "actual": "2026-12-30T08:52:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست08:52 | پایان دریافت بار"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": "2026-12-30T20:45:00+03:30",
+      "gone_at": "2026-12-30T21:39:25+03:30",
+      "history": []
+    },
+    "QSM1218": {
+      "flight_number": "QSM1218",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T10:45:00",
+      "estimated": null,
+      "actual": "2026-12-30T10:20:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست10:20 | پایان دریافت بار"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "PRS4419": {
+      "flight_number": "PRS4419",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T12:00:00",
+      "estimated": null,
+      "actual": "2026-12-30T12:05:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست12:05 | پایان دریافت بار"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "NSN4608": {
+      "flight_number": "NSN4608",
+      "airline": {
+        "en": "Nasim Air",
+        "fa": "نسیم ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T15:00:00",
+      "estimated": null,
+      "actual": "2026-12-30T15:10:00",
+      "dispatch_status": {
+        "en": "Arrived",
+        "fa": "نشست"
+      },
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
+      "board_status": {
+        "en": null,
+        "fa": "نشست15:10 | پایان دریافت بار"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  },
+  "departures": {
+    "PRS4418": {
+      "flight_number": "PRS4418",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T09:15:00",
+      "estimated": null,
+      "actual": "2026-12-30T09:40:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد09:40"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "QSM1219": {
+      "flight_number": "QSM1219",
+      "airline": {
+        "en": "Qeshm Air",
+        "fa": "قشم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T11:30:00",
+      "estimated": null,
+      "actual": "2026-12-30T11:38:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد11:38"
+      },
+      "gate": null,
+      "check_in_text": "3",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "PRS4465": {
+      "flight_number": "PRS4465",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T12:45:00",
+      "estimated": null,
+      "actual": "2026-12-30T12:50:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد12:50"
+      },
+      "gate": null,
+      "check_in_text": "3",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "NSN4609": {
+      "flight_number": "NSN4609",
+      "airline": {
+        "en": "Nasim Air",
+        "fa": "نسیم ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-30T16:00:00",
+      "estimated": null,
+      "actual": "2026-12-30T16:25:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "پروازکرد16:25"
+      },
+      "gate": null,
+      "check_in_text": "3",
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2026-12-30T20:45:00+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    }
+  }
+}
