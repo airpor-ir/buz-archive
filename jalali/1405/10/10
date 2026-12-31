@@ -944,15 +944,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:10:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+      "actual": "2026-12-31T19:12:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "پروازکرد19:12"
       },
       "gate": null,
       "check_in_text": "2",
@@ -1115,6 +1115,39 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T19:21:35+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T19:12:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد19:12"
               }
             ]
           }
