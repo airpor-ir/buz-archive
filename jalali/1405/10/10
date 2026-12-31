@@ -109,15 +109,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T10:10:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T12:40:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست12:40 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -125,7 +128,44 @@
       "first_seen": "2026-12-30T20:45:00+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T12:52:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T12:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست12:40 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRC3977": {
       "flight_number": "IRC3977",
@@ -397,7 +437,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "منتظر اعلام بعدی | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "2",
@@ -521,6 +561,21 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T12:52:11+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی | پایان پذیرش مسافر"
               }
             ]
           }
