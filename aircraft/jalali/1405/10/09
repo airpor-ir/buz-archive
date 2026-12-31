@@ -1,0 +1,61 @@
+{
+  "arrivals": {
+    "QSM1218": {
+      "flight_number": "QSM1218",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4608": {
+      "flight_number": "NSN4608",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "QSM1219": {
+      "flight_number": "QSM1219",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PRS4465": {
+      "flight_number": "PRS4465",
+      "registration": "EP-PRA",
+      "type": null,
+      "icao24": "734241",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "NSN4609": {
+      "flight_number": "NSN4609",
+      "registration": "EP-NSR",
+      "type": null,
+      "icao24": "733a72",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "arrivals": {
+    "NSN4608": {
+      "flight_number": "NSN4608",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "NSN4609": {
+      "flight_number": "NSN4609",
+      "registration": "EP-NSD",
+      "type": null,
+      "icao24": "733a64",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRC3915": {
+      "flight_number": "IRC3915",
+      "registration": "EP-ASR",
+      "type": null,
+      "icao24": "730672",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
