@@ -860,19 +860,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:10:00",
-      "estimated": "2026-12-31T18:00:00",
+      "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
-      },
+      "dispatch_status": null,
       "remark": {
         "en": "Check-in Now",
         "fa": "پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد18:00 | پذیرش مسافر"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "2",
@@ -984,6 +981,32 @@
               {
                 "en": null,
                 "fa": "تاخیردارد18:00 | پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:01:34+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T18:00:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد18:00 | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
               }
             ]
           }
