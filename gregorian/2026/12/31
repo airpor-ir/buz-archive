@@ -291,12 +291,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست16:57 | دریافت بار"
+        "fa": "نشست16:57 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -435,6 +435,31 @@
               {
                 "en": null,
                 "fa": "نشست16:57 | دریافت بار"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:41:35+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست16:57 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست16:57 | پایان دریافت بار"
               }
             ]
           }
@@ -842,12 +867,12 @@
         "fa": "تاخیردارد"
       },
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد18:00 | پذیرش مسافر"
+        "fa": "تاخیردارد18:00 | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "2",
@@ -910,6 +935,31 @@
             "check_in_text": [
               null,
               "2"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:41:35+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد18:00 | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد18:00 | پایان پذیرش مسافر"
+              }
             ]
           }
         }
