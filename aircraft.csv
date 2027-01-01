@@ -1,0 +1,16 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,QSM1218,2026-12-30,QSM1218,EP-FQJ,,731a2a,,,board THR
+arrivals,NSN4608,2026-12-30,NSN4608,EP-NSR,,733a72,,,board THR
+departures,QSM1219,2026-12-30,QSM1219,EP-FQJ,,731a2a,,,board THR
+departures,PRS4465,2026-12-30,PRS4465,EP-PRA,,734241,,,board THR
+departures,NSN4609,2026-12-30,NSN4609,EP-NSR,,733a72,,,board THR
+arrivals,NSN4608,2026-12-31,NSN4608,EP-NSD,,733a64,,,board THR
+arrivals,IRC3914,2026-12-31,IRC3914,EP-ASR,,730672,,,board THR
+arrivals,INA6714,2026-12-31,INA6714,EP-AOA,,7305e1,,,board THR
+departures,NSN4609,2026-12-31,NSN4609,EP-NSD,,733a64,,,board THR
+departures,IRC3915,2026-12-31,IRC3915,EP-ASR,,730672,,,board THR
+departures,INA6715,2026-12-31,INA6715,EP-AOA,,7305e1,,,board THR
+arrivals,NSN4608,2027-01-01,NSN4608,EP-NSD,,733a64,,,board THR
+arrivals,VRH5872,2027-01-01,VRH5872,EP-VAR,,735832,,,board THR
+departures,NSN4609,2027-01-01,NSN4609,EP-NSD,,733a64,,,board THR
+departures,VRH5873,2027-01-01,VRH5873,EP-VAR,,735832,,,board THR
